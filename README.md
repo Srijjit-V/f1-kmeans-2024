@@ -55,7 +55,7 @@ PCA reduced the 5 features to 2 dimensions, which together explain **87.9% of to
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/f1-kmeans-2024.git
+git clone https://github.com/Srijjit-V/f1-kmeans-2024.git
 cd f1-kmeans-2024
 
 # Install dependencies
